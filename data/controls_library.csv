@@ -1,0 +1,59 @@
+Control ID,Control_Name,Control_Description
+1,Formalise build configurations,System Hardening GuidelinesIAG Security Configuration Standard
+2,Application Hardening,Ensuring that applications are hardened in line with an appropriate hardening standard (e.g. vendor guidelines or Center for Internet Security [CIS] benchmark).
+3,Asset lifecycle,Assets or Configuration Items (CIs) are defined within the CMDB. Assets are managed throughout their lifecycle.
+4,Software Development Lifecycle (SDLC)/Pipeline,Ensuring that secure coding practices is performed for software development lifecycle.
+5,Security Assurance,Perform a threat-based security assurance assessment prior to production use.
+6,Threat assessment,Include information security risk assessments in security assurance activities.
+7,Security requirements,Document and implement security requirements for new IT systems before production deployment of IT systems or enhancements.
+8,Policies and standards,"Ensure design, introduction, operation, use and management IAG systems comply with IAG policies and standards."
+9,Vulnerability Scanning,"Systems are scanned to identify vulnerabilities and missing security patches and findings are addressed in a timely manner based on their severities.Note: Ongoing, any vulnerabilities raised by these tools, need to be resolved in accordance with the timeframes in theThreat and Vulnerability Management Standard. This will be checked by Secure@Build. System owners are therefore encouraged to proactively review findings, to avoid delays to release activities."
+10,Patch Management,"Patch management - Identification, Assessment & Installation of patches."
+11,Endpoint anti-malware,End user devices and/or servers are protected with advanced machine learning based endpoint detection and response tools.
+12,Endpoint firewall,End user devices and/or servers leverage a host based firewall.
+13,Endpoint Intrusion Detection,End user devices and/or servers are protected with host based Intrusion Detection System/Intrusion Protection System (IDS/IPS).
+14,Secure Authentication,Authentication is protected (both in transit and at rest)  and uses IAG approved authentication services.
+15,Password Policy,"IAG standards for password expiry, length and complexity are meet."
+16,Least Privilege and Role Based Access Control,Accounts are assigned only the permissions required to perform the role.E.g. service accounts do not require the interactive logon permission.
+17,Separation of Duties,"The segregation of conflicting duties and areas of responsibility will reduce the opportunity for unauthorised or unintentional modification, or misuse of the organisation’s information assets."
+18,Account Management,"Approvals, onboarding, offboarding and Periodic validation of user access is managed."
+19,Privileged Access Management,"Manage and control of elevated privileges and access for users, applications, and machines."
+20,Multi-Factor Authentication for standard user access,An MFA prompt is required/enforced based on the data classification and device trust level.
+21,Multi-Factor Authentication for Privileged access,"Access is limited to IAG devices (not based on IP address), and an MFA prompt is required every time an administrator logs on."
+22,Logging of Security Events,Ensure Information systems and infrastructure log IT security events.
+23,Security Incident Management,Security event are sent to centralised SIEM and monitored by SOC team.
+24,Security Awareness Training,Security training for administrators and end-users of a system (includes awareness training).
+25,System Administrator Training,Privileged users are provided with training on how to manage systems correctly.
+26,System Backup and Recovery,Systems and data is backed up and recovery processes in place.
+27,Disaster Recovery Plan,"Defining, implementing and testing a Disaster Recovery Plan supports the Recovery Point Objective (RPO) and Recovery Time Objective (RTO) requirements defined in the Business Continuity Plan."
+28,Separation of Non-production Environments,Establish separate environments for production and non-production environments.
+29,Network Segmentation,"Filter network traffic restricting to business purposes, such as utilising packet filtering Firewalls with FW rules based on source and destination (e.g. IP addresses, identity, device, URL) and service (e.g. TCP ports, application protocols) provide basic network traffic protections (e.g. anti-spoofing, NAT, network segmentation, PCI CDE isolation, etc.)."
+30,Management network/zone,A dedicated and controlled management network or zone. Access to management interfaces is limited to users/devices with access to the management network.
+31,Data Loss Prevention,Data Loss Prevention (DLP) capability helps to control the removal and transferal of data exiting and within the business.
+32,Penetration Testing,Penetration testing is a specialized type of assessment conducted on information systems or individual system components to identify vulnerabilities that could be exploited by adversaries.
+33,Change Management,"Configuration change controls for organizational information systems involve the systematic proposal, justification, implementation, testing, review, and disposition of changes to the systems, including system upgrades and modifications."
+34,Personnel screening,"Personnel screening and rescreening activities reflect applicable federal laws, Executive Orders, directives, regulations, policies, standards, guidance, and specific criteria established for the risk designations of assigned positions."
+35,Supply chain protection,"Implementing a standardized process to address supply chain risk with respect to information systems and system components, and to educate the acquisition workforce on threats, risk, and required security controls."
+36,High Availability/Resiliency,Priority protection helps prevent lower-priority processes from delaying or interfering with the information system servicing any higher-priority processes. Quotas prevent users or processes from obtaining more than predetermined amounts of resources.
+37,Encryption of data in transit,Protecting the confidentiality and integrity of transmitted information applies to internal and external networks as well as any system components that can transmit information.
+38,Encryption of data at rest,Implement cryptographic mechanisms to prevent unauthorized disclosure and modification of information at rest (online/offline data storage).
+39,Web filtering,"The control that monitors and manages the locations where users are browsing on the Internet, enabling an organization to either allow or block web traffic in order to protect against potential threats and enforce corporate policy."
+40,Email filtering,Filter outbound and inbound email to detect a block:SPAMPhishingExecutable contentMalicious scripts or software
+41,End-user device management,e.g. MDM and SCCMIncludes remote wipe.
+42,Limit access to IAG managed devices,"For desktop/laptop applications, access is limited to IAG domain joined devices.For mobile devices, access is limited to IAG Mobile Device Management (MDM)."
+43,Data/Application Sandboxing/Containerisation,"IAG data is contained with in an application, thus enabling use of IAG data from an unmanaged device.e.g. Mobile Application Management (MAM) toolsets."
+44,Documentation,"Creating and maintaining sufficient system documentation. (Solution design, build, procedures and hardening documentation)."
+45,Vendor Management,Maintains an approved list of vendors and service providers. Vendors and service providers are assessed to ensure they meet IAG security standards. Vendors and service providers have their performance measured against the contract and SLAs.
+46,Device Isolation and Compliance Checks,"Detects device compliance against corporate standards, for example;• OS and application patching• Active and up to date anti-malware• Active host based firewall• Active host based IDS/IPS• Geo Location (IP) based rulesAnd does not allow LAN access unless compliance checks pass."
+47,Device or Application Restrictions,Administrator can set policies around what features of a device or app are enabled or disabled.USB devices whitelist/blacklistCopy and pasteData sharing controls
+48,Denial of Service (DoS) Protection,Protects from unintentional and intentional denial of service attacks on application/systems.
+49,Web Application Firewall (WAF),Preventing application layer  attacks.
+50,Operational Monitoring,Operational health and metrics of applications/systems and/or infrastructures are monitored.
+51,Data Governance,Ensuring compliance to data governance policies and standards.
+52,Secret Management,"Ensuring authentication credentials/secrets (e.g., passwords and access tokens) are securely used, rotated, stored, and managed."
+53,Session Management,"Ensure the lifecycle of authenticated sessions are securely managed. This includes enforcing session inactivity, maximum lifetime and invalidation/logout."
+54,Data removal and hardware disposal,"Ensure all residual data (e.g. customer/corporate information and configuration /settings including passwords) are securely removed from any devices (e.g. servers, network appliances) during decommission process. If data is encrypted on hard drive or cloud storage, make sure the data encryption key and key encryption key is deleted.Engage Decom Squad for standard IAG Decommission Certificate process."
+55,Chain Of Custody,"Chain of custody is a process that tracks the movement of evidence through its collection, safeguarding, and analysis life cycle by documenting each person who handled the evidence, the date and time it was collected or transferred, and the purpose for the transfer. If the reviewer is a human or if the review function is automated but separate from the release/transfer function, the information system associates the identity of the reviewer of the information to be released with the information and the information label. In the case of human reviews, this control enhancement provides organizational officials the means to identify who reviewed and released the information. In the case of automated reviews, this control enhancement ensures that only approved review functions are employed."
+56,File Integrity Monitoring (FIM) / File Access Monitoring (FAM),"FIM helps system owner to get notifications on unauthorized changes to system files, folders, etc. once they are baselined. This control can also provide a comparative reference to the latest changes made to the previously baselined version enabling forensics/auditing team to get insights into the changes made, by whom, etc."
+57,Data Masking,Sensitive data (e.g. PII and other identifiers) has data removed such that the original values are not discernible.Masking needs to mitigate unmasking when compared with other large datasets.
+58,Just in Time Access,Access is provided only when the user or system requires it.Access is approved at the time if/when appropriate justification is provided.Access is time limited to the change window. Reapproval is required at least every 24 hours.

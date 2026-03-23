@@ -1,0 +1,52 @@
+2025-03-20 21:56:14,847 - INFO - Loading SentenceTransformer model...
+2025-03-20 21:56:14,860 - INFO - Use pytorch device_name: mps
+2025-03-20 21:56:14,860 - INFO - Load pretrained SentenceTransformer: paraphrase-MiniLM-L6-v2
+2025-03-20 21:56:21,877 - INFO - Initializing Qdrant client...
+2025-03-20 21:56:21,975 - INFO - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+2025-03-20 21:56:21,976 - INFO - Loading CSV file from /Users/s748779/qdrant_tests/data/ControlLib_Table.csv...
+2025-03-20 21:56:21,977 - INFO - Data loaded successfully.
+2025-03-20 21:56:21,978 - INFO -    Control ID                                    Control_Name  ...                           CIS Mapping NIST Mapping
+0           1                  Formalise build configurations  ...                                   NaN          NaN
+1           2                           Application Hardening  ...                                   NaN          NaN
+2           3                                 Asset lifecycle  ...                          CIS-1, CIS-2          NaN
+3           4  Software Development Lifecycle (SDLC)/Pipeline  ...                                   NaN          NaN
+4           5                              Security Assurance  ...  CIS-4, CIS-7, CIS-15, CIS-16, CIS-18          NaN
+
+[5 rows x 9 columns]
+2025-03-20 21:56:22,096 - INFO - Creating collection: control_description_collection...
+2025-03-20 21:56:22,142 - INFO - HTTP Request: DELETE http://localhost:6333/collections/control_description_collection "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,292 - INFO - HTTP Request: PUT http://localhost:6333/collections/control_description_collection "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,293 - INFO - Collection created: control_description_collection
+2025-03-20 21:56:22,293 - INFO - Generating vectors for column: Control_Description...
+2025-03-20 21:56:22,536 - INFO - Vectors generated for : Control_Description
+2025-03-20 21:56:22,536 - INFO - Preparing points for insertion...
+2025-03-20 21:56:22,538 - INFO - PointStruct data structure created.
+2025-03-20 21:56:22,538 - INFO - Inserting points into Qdrant...
+2025-03-20 21:56:22,564 - INFO - HTTP Request: PUT http://localhost:6333/collections/control_description_collection/points?wait=true "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,564 - INFO - Qdrant vector db ready to query.
+2025-03-20 21:56:22,564 - INFO - Loading queries from JSON file: /Users/s748779/qdrant_tests/data/attack_queries.json...
+2025-03-20 21:56:22,565 - INFO - Running queries...
+2025-03-20 21:56:22,565 - INFO - Processing query: **Phishing and Social Engineering**: Targeting users to gain access to Azure AD or other authentication mechanisms.
+2025-03-20 21:56:22,629 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,630 - INFO - Processing query: **DDoS Attacks**: Targeting the Akamai CDN and WAF to disrupt services.
+2025-03-20 21:56:22,670 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,671 - INFO - Processing query: **Man-in-the-Middle (MitM) Attacks**: Exploiting weak encryption or misconfigured TLS settings.
+2025-03-20 21:56:22,707 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,707 - INFO - Processing query: **Exploitation of Public-Facing Services**: Targeting GCP services, Docker containers, and APIs exposed to the internet.
+2025-03-20 21:56:22,744 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,744 - INFO - Processing query: **Insider Threats**: Malicious or accidental actions by employees or contractors with access to sensitive data and systems.
+2025-03-20 21:56:22,754 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,754 - INFO - Processing query: **Privilege Escalation**: Exploiting misconfigured IAM roles or permissions to gain unauthorized access.
+2025-03-20 21:56:22,793 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,793 - INFO - Processing query: **Data Exfiltration**: Using legitimate access to export sensitive data from Cloud Storage, BigQuery, or other data stores.
+2025-03-20 21:56:22,803 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,804 - INFO - Processing query: **Misuse of Secrets**: Exploiting poorly managed secrets in Secret Manager.
+2025-03-20 21:56:22,855 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,860 - INFO - Processing query: **Third-Party Vulnerabilities**: Exploiting vulnerabilities in third-party services like Akamai, Docker, or Vertex AI.
+2025-03-20 21:56:22,906 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,906 - INFO - Processing query: **Vendor Compromise**: Compromise of vendors providing services like CDN, WAF, or cloud infrastructure.
+2025-03-20 21:56:22,921 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,921 - INFO - Processing query: **Software Supply Chain Attacks**: Inserting malicious code into software dependencies or updates.
+2025-03-20 21:56:22,973 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:56:22,974 - INFO - Saving query results to results/query_results_attack_queries.csv...
+2025-03-20 21:56:22,975 - INFO - Query results saved successfully.

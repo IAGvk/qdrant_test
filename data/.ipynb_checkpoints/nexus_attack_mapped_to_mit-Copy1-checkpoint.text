@@ -1,0 +1,92 @@
+{
+  "T1566": {
+    "attack_technique_name": "Phishing",
+    "mitigation_ids": ["M1049", "M1031"],
+    "mitigation_names": ["Antivirus/Antimalware", "Network Intrusion Prevention"],
+    "reasonings": [
+      "Antivirus can automatically quarantine suspicious files.",
+      "Network intrusion prevention systems can block malicious email attachments or links."
+    ]
+  },
+  "T1190": {
+    "attack_technique_name": "Exploitation of Public-Facing Application",
+    "mitigation_ids": ["M1047", "M1051"],
+    "mitigation_names": ["Audit", "Update Software"],
+    "reasonings": [
+      "Perform audits or scans to identify potential weaknesses.",
+      "Regular software updates can mitigate exploitation risks."
+    ]
+  },
+  "T1195": {
+    "attack_technique_name": "Supply Chain Compromise",
+    "mitigation_ids": ["M1013", "M1033"],
+    "mitigation_names": ["Application Developer Guidance", "Limit Software Installation"],
+    "reasonings": [
+      "Developers should be cautious when selecting third-party libraries.",
+      "Require developers to pull from internal repositories containing verified packages."
+    ]
+  },
+  "T1531": {
+    "attack_technique_name": "Cloud Service Provider Compromise",
+    "mitigation_ids": ["M1047", "M1018"],
+    "mitigation_names": ["Audit", "User Account Management"],
+    "reasonings": [
+      "Routinely monitor user permissions to ensure only expected users have access.",
+      "Limit permissions for creating, deleting, and altering compute components."
+    ]
+  },
+  "T1078": {
+    "attack_technique_name": "Insider Threat",
+    "mitigation_ids": ["M1018", "M1026"],
+    "mitigation_names": ["User Account Management", "Privileged Account Management"],
+    "reasonings": [
+      "Implement robust user account management practices.",
+      "Remove users from the local administrator group on systems."
+    ]
+  },
+  "T1530": {
+    "attack_technique_name": "Data from Cloud Storage Object",
+    "mitigation_ids": ["M1047", "M1041"],
+    "mitigation_names": ["Audit", "Encrypt Sensitive Information"],
+    "reasonings": [
+      "Frequently check permissions on cloud storage.",
+      "Encrypt data stored at rest in cloud storage."
+    ]
+  },
+  "T1548": {
+    "attack_technique_name": "Abuse Elevation Control Mechanism",
+    "mitigation_ids": ["M1026", "M1052"],
+    "mitigation_names": ["Privileged Account Management", "User Account Control"],
+    "reasonings": [
+      "Remove users from the local administrator group on systems.",
+      "Use the highest enforcement level for UAC when possible."
+    ]
+  },
+  "T1003": {
+    "attack_technique_name": "Credential Dumping",
+    "mitigation_ids": ["M1015", "M1026"],
+    "mitigation_names": ["Active Directory Configuration", "Privileged Account Management"],
+    "reasonings": [
+      "Manage the access control list for 'Replicating Directory Changes All'.",
+      "Remove users from the local administrator group on systems."
+    ]
+  },
+  "T1020": {
+    "attack_technique_name": "Data Exfiltration",
+    "mitigation_ids": ["M1057", "M1041"],
+    "mitigation_names": ["Data Loss Prevention", "Encrypt Sensitive Information"],
+    "reasonings": [
+      "Implement DLP solutions to monitor and control the flow of sensitive information.",
+      "Ensure that all wired and/or wireless traffic is encrypted appropriately."
+    ]
+  },
+  "T1578": {
+    "attack_technique_name": "Misconfigured Cloud Services",
+    "mitigation_ids": ["M1047", "M1018"],
+    "mitigation_names": ["Audit", "User Account Management"],
+    "reasonings": [
+      "Routinely monitor user permissions to ensure only expected users have access.",
+      "Limit permissions for creating, deleting, and altering compute components."
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+    "queries": [
+        "**Phishing and Social Engineering**: Targeting users to gain access to Azure AD or other authentication mechanisms.",
+        "**DDoS Attacks**: Targeting the Akamai CDN and WAF to disrupt services.",
+        "**Man-in-the-Middle (MitM) Attacks**: Exploiting weak encryption or misconfigured TLS settings.",
+        "**Exploitation of Public-Facing Services**: Targeting GCP services, Docker containers, and APIs exposed to the internet.",
+        "**Insider Threats**: Malicious or accidental actions by employees or contractors with access to sensitive data and systems.",
+        "**Privilege Escalation**: Exploiting misconfigured IAM roles or permissions to gain unauthorized access.",
+        "**Data Exfiltration**: Using legitimate access to export sensitive data from Cloud Storage, BigQuery, or other data stores.",
+        "**Misuse of Secrets**: Exploiting poorly managed secrets in Secret Manager.",
+        "**Third-Party Vulnerabilities**: Exploiting vulnerabilities in third-party services like Akamai, Docker, or Vertex AI.",
+        "**Vendor Compromise**: Compromise of vendors providing services like CDN, WAF, or cloud infrastructure.",
+        "**Software Supply Chain Attacks**: Inserting malicious code into software dependencies or updates."
+    ]
+}

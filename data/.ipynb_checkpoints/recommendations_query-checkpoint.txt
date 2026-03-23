@@ -1,0 +1,7 @@
+query
+**Implement Strong Authentication**: Use multi-factor authentication (MFA) for all users, especially for Azure AD and IAM roles.
+**Regular Security Audits**: Conduct regular security audits and penetration testing to identify and mitigate vulnerabilities.
+**Network Segmentation**: Implement network segmentation to limit the impact of a potential breach.
+**Monitoring and Logging**: Ensure comprehensive logging and monitoring using Splunk and other tools to detect and respond to suspicious activities.
+**Vendor Risk Management**: Regularly assess the security posture of third-party vendors and enforce strict security requirements.
+**Employee Training**: Conduct regular security awareness training for employees to prevent phishing and social engineering attacks.

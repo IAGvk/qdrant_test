@@ -1,0 +1,194 @@
+﻿query
+"### Attack Tree for Phishing and Social Engineering
+
+#### Goal: Gain unauthorized access to Azure AD or other authentication mechanisms
+
+1. **Phishing Email**
+   - Craft a convincing email
+   - Include a link to a fake login page
+   - Send email to target users
+
+2. **Social Engineering**
+   - Call target users pretending to be IT support
+   - Ask for login credentials or MFA codes
+
+3. **Compromise User Credentials**
+   - Use stolen credentials to log in to Azure AD
+   - Bypass MFA if possible
+
+4. **Access Sensitive Systems**
+   - Use compromised credentials to access GCP services
+   - Escalate privileges if necessary"
+"### Attack Tree for DDoS Attacks
+
+#### Goal: Disrupt services by overwhelming Akamai CDN and WAF
+
+1. **Identify Target**
+   - Determine the IP addresses or domain names of the CDN and WAF
+
+2. **Launch DDoS Attack**
+   - Use a botnet to generate massive traffic
+   - Target the identified IP addresses or domain names
+
+3. **Overwhelm Services**
+   - Flood the CDN and WAF with requests
+   - Cause service degradation or outage"
+"### Attack Tree for Man-in-the-Middle (MitM) Attacks
+
+#### Goal: Intercept and manipulate data between users and services
+
+1. **Identify Weak Encryption**
+   - Scan for services using weak or misconfigured TLS settings
+
+2. **Position as MitM**
+   - Use techniques like ARP spoofing or DNS poisoning
+   - Intercept traffic between users and services
+
+3. **Intercept Data**
+   - Capture sensitive information such as login credentials
+   - Manipulate data in transit
+
+4. **Exploit Captured Data**
+   - Use captured credentials to access services
+   - Escalate privileges if necessary"
+"### Attack Tree for Exploitation of Public-Facing Services
+
+#### Goal: Exploit vulnerabilities in GCP services, Docker containers, and APIs
+
+1. **Identify Public-Facing Services**
+   - Scan for exposed GCP services, Docker containers, and APIs
+
+2. **Find Vulnerabilities**
+   - Use automated tools to scan for known vulnerabilities
+   - Manually test for unknown vulnerabilities
+
+3. **Exploit Vulnerabilities**
+   - Use exploits to gain unauthorized access
+   - Escalate privileges if necessary
+
+4. **Access Sensitive Data**
+   - Extract data from Cloud Storage, BigQuery, or other data stores
+   - Exfiltrate data to an external location"
+"### Attack Tree for Insider Threats
+
+#### Goal: Malicious or accidental actions by employees or contractors
+
+1. **Identify Insider**
+   - Determine which employees or contractors have access to sensitive data
+
+2. **Malicious Actions**
+   - Deliberately misuse access to steal or manipulate data
+   - Escalate privileges if necessary
+
+3. **Accidental Actions**
+   - Accidentally expose sensitive data due to misconfiguration or error
+   - Cause service disruption through unintended actions
+
+4. **Mitigate Impact**
+   - Detect and respond to suspicious activities
+   - Limit access to sensitive data through IAM policies"
+"### Attack Tree for Privilege Escalation
+
+#### Goal: Gain unauthorized access by exploiting misconfigured IAM roles or permissions
+
+1. **Identify Misconfigured Roles**
+   - Scan for IAM roles with excessive permissions
+   - Identify users with access to these roles
+
+2. **Exploit Misconfiguration**
+   - Use legitimate access to assume higher-privilege roles
+   - Escalate privileges within the system
+
+3. **Access Sensitive Systems**
+   - Use escalated privileges to access sensitive data and systems
+   - Extract or manipulate data"
+"### Attack Tree for Data Exfiltration
+
+#### Goal: Export sensitive data from Cloud Storage, BigQuery, or other data stores
+
+1. **Identify Sensitive Data**
+   - Determine which data stores contain sensitive information
+
+2. **Gain Access**
+   - Use legitimate or compromised credentials to access data stores
+   - Escalate privileges if necessary
+
+3. **Extract Data**
+   - Download or copy sensitive data
+   - Use legitimate tools or scripts to automate data extraction
+
+4. **Exfiltrate Data**
+   - Transfer data to an external location
+   - Use encrypted channels to avoid detection"
+"### Attack Tree for Misuse of Secrets
+
+#### Goal: Exploit poorly managed secrets in Secret Manager
+
+1. **Identify Secrets**
+   - Determine which secrets are stored in Secret Manager
+
+2. **Gain Access**
+   - Use legitimate or compromised credentials to access Secret Manager
+   - Escalate privileges if necessary
+
+3. **Extract Secrets**
+   - Download or copy secrets
+   - Use secrets to access sensitive systems
+
+4. **Exploit Secrets**
+   - Use extracted secrets to gain unauthorized access
+   - Escalate privileges within the system"
+"### Attack Tree for Third-Party Vulnerabilities
+
+#### Goal: Exploit vulnerabilities in third-party services like Akamai, Docker, or Vertex AI
+
+1. **Identify Third-Party Services**
+   - Determine which third-party services are in use
+
+2. **Find Vulnerabilities**
+   - Use automated tools to scan for known vulnerabilities
+   - Manually test for unknown vulnerabilities
+
+3. **Exploit Vulnerabilities**
+   - Use exploits to gain unauthorized access
+   - Escalate privileges if necessary
+
+4. **Access Sensitive Data**
+   - Extract data from third-party services
+   - Exfiltrate data to an external location"
+"### Attack Tree for Vendor Compromise
+
+#### Goal: Compromise vendors providing services like CDN, WAF, or cloud infrastructure
+
+1. **Identify Vendors**
+   - Determine which vendors provide critical services
+
+2. **Compromise Vendor**
+   - Use phishing, social engineering, or other techniques to compromise vendor employees
+   - Exploit vulnerabilities in vendor systems
+
+3. **Gain Access**
+   - Use compromised vendor access to infiltrate the target organization
+   - Escalate privileges if necessary
+
+4. **Access Sensitive Data**
+   - Extract data from the target organization
+   - Exfiltrate data to an external location"
+"### Attack Tree for Software Supply Chain Attacks
+
+#### Goal: Insert malicious code into software dependencies or updates
+
+1. **Identify Software Dependencies**
+   - Determine which software dependencies are in use
+
+2. **Compromise Dependency**
+   - Insert malicious code into open-source projects or third-party libraries
+   - Exploit vulnerabilities in the software supply chain
+
+3. **Distribute Malicious Code**
+   - Ensure the target organization uses the compromised dependency
+   - Wait for the target organization to update or install the dependency
+
+4. **Exploit Malicious Code**
+   - Use the malicious code to gain unauthorized access
+   - Escalate privileges within the system"

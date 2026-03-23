@@ -1,0 +1,52 @@
+2025-03-20 22:01:58,577 - INFO - Loading SentenceTransformer model...
+2025-03-20 22:01:58,588 - INFO - Use pytorch device_name: mps
+2025-03-20 22:01:58,588 - INFO - Load pretrained SentenceTransformer: paraphrase-MiniLM-L6-v2
+2025-03-20 22:02:01,664 - INFO - Initializing Qdrant client...
+2025-03-20 22:02:01,753 - INFO - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+2025-03-20 22:02:01,753 - INFO - Loading CSV file from /Users/s748779/qdrant_tests/data/Threat_Model_Table.csv...
+2025-03-20 22:02:01,759 - INFO - Data loaded successfully.
+2025-03-20 22:02:01,759 - INFO -            Threat_Type Threat_Event_ID  ...                                       Threat_Event                           Threat_Event_Description
+0  Adversarial Threats          ADV001  ...                                  Session hijacking                                                NaN
+1  Adversarial Threats          ADV002  ...  Unauthorised access to legitimate authenticati...  The threat obtains unauthorised access to legi...
+2  Adversarial Threats          ADV003  ...        Exploit vulnerable authorisation mechanisms  The threat exploits vulnerabilities in the aut...
+3  Adversarial Threats          ADV004  ...  Unauthorised monitoring and/or modification of...  The threat gains unauthorised access to inform...
+4  Adversarial Threats          ADV005  ...           Conduct a denial of service (DoS) attack  ‘The threat deliberately impairs the availabil...
+
+[5 rows x 5 columns]
+2025-03-20 22:02:01,874 - INFO - Creating collection: threat_event_description_collection...
+2025-03-20 22:02:01,880 - INFO - HTTP Request: DELETE http://localhost:6333/collections/threat_event_description_collection "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,047 - INFO - HTTP Request: PUT http://localhost:6333/collections/threat_event_description_collection "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,048 - INFO - Collection created: threat_event_description_collection
+2025-03-20 22:02:02,048 - INFO - Generating vectors for column: Threat_Event_Description...
+2025-03-20 22:02:02,496 - INFO - Vectors generated for : Threat_Event_Description
+2025-03-20 22:02:02,496 - INFO - Preparing points for insertion...
+2025-03-20 22:02:02,498 - INFO - PointStruct data structure created.
+2025-03-20 22:02:02,498 - INFO - Inserting points into Qdrant...
+2025-03-20 22:02:02,518 - INFO - HTTP Request: PUT http://localhost:6333/collections/threat_event_description_collection/points?wait=true "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,519 - INFO - Qdrant vector db ready to query.
+2025-03-20 22:02:02,519 - INFO - Loading queries from JSON file: /Users/s748779/qdrant_tests/data/attack_queries.json...
+2025-03-20 22:02:02,519 - INFO - Running queries...
+2025-03-20 22:02:02,519 - INFO - Processing query: **Phishing and Social Engineering**: Targeting users to gain access to Azure AD or other authentication mechanisms.
+2025-03-20 22:02:02,592 - INFO - HTTP Request: POST http://localhost:6333/collections/threat_event_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,593 - INFO - Processing query: **DDoS Attacks**: Targeting the Akamai CDN and WAF to disrupt services.
+2025-03-20 22:02:02,638 - INFO - HTTP Request: POST http://localhost:6333/collections/threat_event_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,638 - INFO - Processing query: **Man-in-the-Middle (MitM) Attacks**: Exploiting weak encryption or misconfigured TLS settings.
+2025-03-20 22:02:02,680 - INFO - HTTP Request: POST http://localhost:6333/collections/threat_event_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,680 - INFO - Processing query: **Exploitation of Public-Facing Services**: Targeting GCP services, Docker containers, and APIs exposed to the internet.
+2025-03-20 22:02:02,722 - INFO - HTTP Request: POST http://localhost:6333/collections/threat_event_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,723 - INFO - Processing query: **Insider Threats**: Malicious or accidental actions by employees or contractors with access to sensitive data and systems.
+2025-03-20 22:02:02,736 - INFO - HTTP Request: POST http://localhost:6333/collections/threat_event_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,736 - INFO - Processing query: **Privilege Escalation**: Exploiting misconfigured IAM roles or permissions to gain unauthorized access.
+2025-03-20 22:02:02,775 - INFO - HTTP Request: POST http://localhost:6333/collections/threat_event_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,776 - INFO - Processing query: **Data Exfiltration**: Using legitimate access to export sensitive data from Cloud Storage, BigQuery, or other data stores.
+2025-03-20 22:02:02,789 - INFO - HTTP Request: POST http://localhost:6333/collections/threat_event_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,789 - INFO - Processing query: **Misuse of Secrets**: Exploiting poorly managed secrets in Secret Manager.
+2025-03-20 22:02:02,832 - INFO - HTTP Request: POST http://localhost:6333/collections/threat_event_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,832 - INFO - Processing query: **Third-Party Vulnerabilities**: Exploiting vulnerabilities in third-party services like Akamai, Docker, or Vertex AI.
+2025-03-20 22:02:02,872 - INFO - HTTP Request: POST http://localhost:6333/collections/threat_event_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,872 - INFO - Processing query: **Vendor Compromise**: Compromise of vendors providing services like CDN, WAF, or cloud infrastructure.
+2025-03-20 22:02:02,899 - INFO - HTTP Request: POST http://localhost:6333/collections/threat_event_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,900 - INFO - Processing query: **Software Supply Chain Attacks**: Inserting malicious code into software dependencies or updates.
+2025-03-20 22:02:02,944 - INFO - HTTP Request: POST http://localhost:6333/collections/threat_event_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 22:02:02,944 - INFO - Saving query results to results/query_results_attack_queries.csv...
+2025-03-20 22:02:02,947 - INFO - Query results saved successfully.

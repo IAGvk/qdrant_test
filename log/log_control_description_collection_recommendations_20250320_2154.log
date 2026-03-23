@@ -1,0 +1,42 @@
+2025-03-20 21:54:19,969 - INFO - Loading SentenceTransformer model...
+2025-03-20 21:54:19,981 - INFO - Use pytorch device_name: mps
+2025-03-20 21:54:19,981 - INFO - Load pretrained SentenceTransformer: paraphrase-MiniLM-L6-v2
+2025-03-20 21:54:23,913 - INFO - Initializing Qdrant client...
+2025-03-20 21:54:23,990 - INFO - HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+2025-03-20 21:54:23,990 - INFO - Loading CSV file from /Users/s748779/qdrant_tests/data/ControlLib_Table.csv...
+2025-03-20 21:54:23,992 - INFO - Data loaded successfully.
+2025-03-20 21:54:23,992 - INFO -    Control ID                                    Control_Name  ...                           CIS Mapping NIST Mapping
+0           1                  Formalise build configurations  ...                                   NaN          NaN
+1           2                           Application Hardening  ...                                   NaN          NaN
+2           3                                 Asset lifecycle  ...                          CIS-1, CIS-2          NaN
+3           4  Software Development Lifecycle (SDLC)/Pipeline  ...                                   NaN          NaN
+4           5                              Security Assurance  ...  CIS-4, CIS-7, CIS-15, CIS-16, CIS-18          NaN
+
+[5 rows x 9 columns]
+2025-03-20 21:54:24,103 - INFO - Creating collection: control_description_collection...
+2025-03-20 21:54:24,153 - INFO - HTTP Request: DELETE http://localhost:6333/collections/control_description_collection "HTTP/1.1 200 OK"
+2025-03-20 21:54:24,304 - INFO - HTTP Request: PUT http://localhost:6333/collections/control_description_collection "HTTP/1.1 200 OK"
+2025-03-20 21:54:24,305 - INFO - Collection created: control_description_collection
+2025-03-20 21:54:24,305 - INFO - Generating vectors for column: Control_Description...
+2025-03-20 21:54:24,511 - INFO - Vectors generated for : Control_Description
+2025-03-20 21:54:24,511 - INFO - Preparing points for insertion...
+2025-03-20 21:54:24,513 - INFO - PointStruct data structure created.
+2025-03-20 21:54:24,513 - INFO - Inserting points into Qdrant...
+2025-03-20 21:54:24,536 - INFO - HTTP Request: PUT http://localhost:6333/collections/control_description_collection/points?wait=true "HTTP/1.1 200 OK"
+2025-03-20 21:54:24,537 - INFO - Qdrant vector db ready to query.
+2025-03-20 21:54:24,537 - INFO - Loading queries from JSON file: /Users/s748779/qdrant_tests/data/recommendations.json...
+2025-03-20 21:54:24,537 - INFO - Running queries...
+2025-03-20 21:54:24,538 - INFO - Processing query: **Implement Strong Authentication**: Use multi-factor authentication (MFA) for all users, especially for Azure AD and IAM roles.
+2025-03-20 21:54:24,604 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:54:24,605 - INFO - Processing query: **Regular Security Audits**: Conduct regular security audits and penetration testing to identify and mitigate vulnerabilities.
+2025-03-20 21:54:24,646 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:54:24,646 - INFO - Processing query: **Network Segmentation**: Implement network segmentation to limit the impact of a potential breach.
+2025-03-20 21:54:24,685 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:54:24,686 - INFO - Processing query: **Monitoring and Logging**: Ensure comprehensive logging and monitoring using Splunk and other tools to detect and respond to suspicious activities.
+2025-03-20 21:54:24,723 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:54:24,724 - INFO - Processing query: **Vendor Risk Management**: Regularly assess the security posture of third-party vendors and enforce strict security requirements.
+2025-03-20 21:54:24,761 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:54:24,762 - INFO - Processing query: **Employee Training**: Conduct regular security awareness training for employees to prevent phishing and social engineering attacks.
+2025-03-20 21:54:24,801 - INFO - HTTP Request: POST http://localhost:6333/collections/control_description_collection/points/search "HTTP/1.1 200 OK"
+2025-03-20 21:54:24,802 - INFO - Saving query results to results/query_results_recommendations.csv...
+2025-03-20 21:54:24,803 - INFO - Query results saved successfully.
